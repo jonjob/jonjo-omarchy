@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "jonjo.nottingham-weather",
+  "name": "Nottingham Weather",
+  "version": "1.0.0",
+  "author": "jonjo",
+  "description": "Draggable glassy weather card on workspace 1, behind windows, with current Nottingham conditions and a five-day forecast. Fetches Open-Meteo every 15 minutes unless refreshEnabled is false.",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "Card.qml"
+  }
+}

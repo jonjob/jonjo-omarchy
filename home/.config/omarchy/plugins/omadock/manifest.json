@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "omadock",
+  "name": "OmaDock",
+  "version": "4.17.0",
+  "author": "thepathless",
+  "license": "MIT",
+  "description": "Dock for Omarchy — clean, modern, high-performance application dock with zero-CPU autohide, tiling window adaptation, and deep customization",
+  "kinds": [
+    "overlay"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "DockHost.qml"
+  },
+  "tags": [
+    "launcher",
+    "quickshell",
+    "hyprland"
+  ]
+}

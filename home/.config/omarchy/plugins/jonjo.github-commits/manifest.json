@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "jonjo.github-commits",
+  "name": "GitHub Commits",
+  "version": "1.0.0",
+  "author": "jonjo",
+  "description": "Draggable glassy GitHub commits card on workspace 1, behind windows, with week, month, 6-month, and year graphs. Fetches the signed-in GitHub contribution calendar every 30 minutes unless refreshEnabled is false.",
+  "kinds": ["service"],
+  "entryPoints": {
+    "service": "Card.qml"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "card.title": "GitHub commits",
+  "card.login": "%1",
+  "card.total": { "one": "%1 commit", "other": "%1 commits" },
+  "range.week": "Week",
+  "range.month": "Month",
+  "range.half": "6 months",
+  "range.year": "Year",
+  "status.loading": "Fetching commits…",
+  "status.offline": "Commits unavailable",
+  "status.stale": "Updated earlier"
+}

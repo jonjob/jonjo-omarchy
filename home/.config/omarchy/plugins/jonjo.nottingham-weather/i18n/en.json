@@ -1,0 +1,8 @@
+{
+  "card.place": "Nottingham",
+  "card.feels": "Feels like %1",
+  "card.forecast": "Next five days",
+  "status.loading": "Fetching weather…",
+  "status.offline": "Weather unavailable",
+  "status.stale": "Updated earlier"
+}
